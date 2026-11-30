@@ -1,206 +1,184 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# TikTok Agency Monthly Performance Report Template: Paid vs. Organic Attribution, ROAS Calculator & Client Analytics System
-<img width="1125" height="790" alt="image" src="https://github.com/user-attachments/assets/023c9ea1-6af3-4d6f-beb7-daaebb580894" />
+# TikTok Monthly Performance Report Template (Excel + Free Web App): Paid vs. Organic Attribution, ROAS Calculator & Decision Dashboard
 
+<img width="1125" height="790" alt="image" src="https://github.com/user-attachments/assets/023c9ea1-6af3-4d6f-beb7-daaebb580894" />
 
 ![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
 ![Platform: Browser Web App + Microsoft Excel (.xlsx)](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel%20Workbook-green.svg)
-![Category: TikTok Marketing Analytics & Agency Reporting](https://img.shields.io/badge/Category-TikTok%20Agency%20Reporting%20Template-orange.svg)
+![Category: TikTok Marketing Analytics & Reporting](https://img.shields.io/badge/Category-TikTok%20Analytics%20%26%20ROAS%20Template-orange.svg)
+![Skill Level: Beginner-Friendly · No Formulas Required](https://img.shields.io/badge/Setup-Plug%20%26%20Play%20(5%20Mins)-brightgreen.svg)
 
-**The TikTok Agency Monthly Performance Report Template** is a free browser-based **TikTok analytics dashboard** and downloadable **white-label Excel client reporting workbook (.xlsx)** engineered for digital marketing agencies, paid social media buyers, and account managers. Standardize your **TikTok Ads Manager reporting**, automate **paid vs. organic attribution**, benchmark **campaign ROAS, CPA, and CTR**, and transform raw CSV exports into executive-ready client strategy decks with zero maintenance overhead.
+**Stop guessing why your TikTok performance fluctuates—and stop spending your weekends stitching together messy CSV exports.**
 
-*No signup. No software installation. Free instant access in your browser for single-campaign audits, or download the reusable Excel system for multi-client agency automation.*
+The **TikTok Monthly Performance Report Template** is a free browser-based **TikTok analytics & ROAS calculator** paired with a ready-to-use, white-label **Microsoft Excel reporting system (`.xlsx`)**. Built for **small business owners, solo freelancers, growing marketing teams, and boutique agencies**, it turns raw **TikTok Ads Manager** and **Organic Analytics** exports into a clear, senior-level monthly performance report and next-month budget plan in under 5 minutes.
 
-> 🌐 **Live Web App (Free Browser Tool)** → [Launch the Free Interactive TikTok Agency Analytics Dashboard & ROAS Calculator](https://hyvoid.github.io/tiktok-marketing-roi-calculator/)  
+*No data science degree. No fragile pivot tables. Test the analytical logic free in your browser right now, or grab the reusable Excel workbook to run ongoing reports with zero manual formula building.*
+
+> 🌐 **Try Free in Browser (Instant Single-Report Audit)** → [Launch the Free Interactive TikTok Analytics Dashboard & ROAS Calculator](https://hyvoid.github.io/tiktok-marketing-roi-calculator/)  
 >  
-> 📥 **Downloadable Excel Asset (.xlsx)** → [Download the Reusable White-Label TikTok Monthly Performance Report Excel Template](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance) *(Includes full formula access & a 30-day no-questions-asked money-back guarantee)*
+> 📥 **Get the Ready-to-Use Excel System (`.xlsx`)** → [Download the White-Label TikTok Monthly Performance Report Excel Template](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance) *(Unlocked formulas, reusable across months/clients & backed by a 30-day no-questions-asked money-back guarantee)*  
+>  
+> 👀 **Inspect Before You Download** → [Preview the Live Spreadsheet Structure in Google Sheets](https://docs.google.com/spreadsheets/d/1i3q6HAQCca-5AfH4CjU5eOnGMMLe7_T4/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
 ---
 
-## What This TikTok Analytics & Reporting Template Helps You Track and Solve
+## Why Most TikTok Reports Lead to the Wrong Business Decisions
 
-Instead of dumping raw social media metrics into static spreadsheets, this **TikTok performance reporting system** maps high-intent **TikTok Ads Manager** and **Organic Analytics** KPIs directly to commercial decisions.
+If you have ever stared at TikTok Ads Manager wondering *"Are my videos failing, is my targeting wrong, or is TikTok just getting more expensive?"*—you are not alone.
 
-| Agency & Client Pain Point | High-Intent TikTok Metrics Tracked | Automated Solution & Strategic Client Output |
+Most small businesses, freelancers, and junior marketers don't lose money on TikTok because they lack data. They lose money because **TikTok reporting is a multi-factor decision disguised as a simple spreadsheet.**
+
+In TikTok marketing, **no single metric tells the truth on its own:**
+* A **high view count** can hide collapsing organic reach if paid ads are quietly doing all the heavy lifting.
+* A **falling Engagement Rate** looks like a creative problem—when it is often caused by scaling cold traffic ad spend.
+* A **strong 3-Second Hook Rate** paired with a **high CPA** means your videos are actually working, while your landing page or offer is leaking sales.
+
+### A Real-World Example: Surface Metrics vs. True Multi-Factor Diagnosis
+
+Without separating **Paid Amplification** from **Organic Reach** and cross-checking spend shifts, almost everyone—including clients and business owners—blames the wrong thing:
+
+| What You See on the Surface | The Common (Wrong) Conclusion | What Actually Happened (Cross-Factor Attribution) |
 | :--- | :--- | :--- |
-| **Unclear Social Media ROI & Ad Spend Efficiency** | **Blended ROAS**, **MER (Marketing Efficiency Ratio)**, Paid CPA, Customer Acquisition Cost (CAC), Incremental Revenue Lift | Mathematically isolates whether **TikTok paid media spend** generates incremental sales or merely cannibalizes existing **organic brand reach**. |
-| **Inability to Separate Viral Luck from Repeatable Growth** | **3-Second Hook Rate (Thumbstop Rate)**, **Video Hold Rate**, Average Watch Time, Completion Rate, Engagement Rate (ER) | Identifies which **UGC (User-Generated Content) creative formats** and creator hooks drive sustained retention versus one-off viral spikes. |
-| **Subjective Client Debates Over "Good" vs. "Bad" Results** | Market-Adjusted **CPM**, **CPC**, **CTR**, **CVR**, and **CPA** across E-Commerce, Beauty, SaaS, and Consumer Apps | Automatically evaluates client campaigns against verified **TikTok industry benchmarks** segmented by target country and market vertical. |
-| **Misdiagnosed Account Stagnation & Falling Conversions** | **Spark Ads vs. Non-Spark Ads Split**, Frequency, Creative Fatigue Index, Paid vs. Organic Follower Growth Ratio | Diagnoses whether stalled growth stems from **UGC creative fatigue**, inefficient **TikTok media buying**, or audience saturation. |
-| **Unbilled Hours Spent Building Monthly QBR Slide Decks** | Month-over-Month (MoM) Variance, Moving Averages, Budget Pacing, Channel Contribution % | Converts fragmented **TikTok CSV exports** into standardized **white-label client reporting narratives** and next-month budget allocation plans. |
+| **Blended Engagement Rate dropped -35%** | *"Our new videos are boring. Fire the creator."* | **Organic ER didn't drop at all**—broad paid traffic diluted the blended average. |
+| **Total Profile Views doubled** | *"Our account is finally going viral!"* | **78% of views came from Paid Spark & In-Feed Ads**, not free FYP reach. |
+| **Paid Ad Spend jumped +240%** | *(Often checked in a separate tab and ignored)* | **Cold audience expansion** drove cheaper impressions but lower engagement. |
+| **Organic For You Page (FYP) Reach** | *"The TikTok algorithm is shadowbanning us."* | **Baseline organic reach remained completely stable** among core followers. |
+| **The Real Root Cause** | Content quality failure | **Media buying targeting & budget allocation imbalance.** |
 
-## Spreadsheet Preview
+When you cross-check these variables together, your action plan flips completely. Instead of wasting budget reshooting good videos, you know immediately to *trim inefficient cold-traffic spend by 30% and shift budget into your highest-converting creator Spark Ads.*
 
-Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
+### The Execution Gap: Why Knowing the Theory Still Isn't Enough
+Even once you understand how **Paid vs. Organic attribution, Hook Rate, Hold Rate, CPA, Blended ROAS (MER), industry benchmarks, and Month-over-Month trends** interact, **trying to wire all of these factors together manually in a blank spreadsheet every month is exhausting and error-prone.** One missed variable, one misaligned date range, or one broken formula leads to killing a profitable campaign—or walking into a boss/client meeting unable to defend your numbers.
 
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1i3q6HAQCca-5AfH4CjU5eOnGMMLe7_T4/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
-
----
-
-## Quick Start Tutorial: How to Automate Your TikTok Client Reporting Workflow in 4 Steps
-
-Follow this step-by-step agency reporting workflow to turn messy **TikTok Ads Manager CSV exports** into an executive-ready **monthly client performance report** in under 5 minutes.
-
-### Step 1: Configure Client KPI Targets & TikTok Industry Benchmarks
-Open the **Setup** tab to establish your client's operational baseline and evaluation rules:
-1. **Input Account Metadata:** Enter the Client Brand Name, Reporting Period, and Target Geographical Market (e.g., US, UK, SEA, EU).
-2. **Select Market Vertical:** Choose the industry category (e.g., *DTC E-Commerce, Beauty & Skincare, Mobile Apps, B2B SaaS*) to load the corresponding **TikTok industry benchmark dataset**.
-3. **Define KPI Thresholds:** Set your target **Engagement Rate (ER)**, **Click-Through Rate (CTR)**, **Cost Per Acquisition (CPA)**, and **Target ROAS**.
-
-### Step 2: Import Raw CSV Data from TikTok Ads Manager & Business Center
-Eliminate manual copy-pasting and formula maintenance by ingesting raw platform exports directly:
-1. **Organic Content Metrics:** Export your monthly post analytics `.csv` from **TikTok Business Center / Creator Studio** and paste it into the `Raw_Organic_Data` tab.
-2. **Paid Media Buying Data:** Export your campaign spend, impressions, and conversion `.csv` from **TikTok Ads Manager** and paste it into the `Raw_Paid_Data` tab.
-3. **Automated Data Scrubbing:** The built-in parsing engine automatically cleans headers, aligns date ranges, and standardizes currency and percentage formats.
-
-### Step 3: Run the Automated Attribution, ROAS & Creative Diagnostic Engines
-Switch to the analytical output tabs to review your automatically generated performance intelligence:
-- **KPI Standardization Engine:** Computes deduplicated **Blended ROAS (MER)**, Customer Acquisition Cost (CAC), **3-Second Hook Rate**, and **Video Hold Rate**.
-- **Paid vs. Organic Attribution Engine:** Mathematically separates **paid media amplification (Spark Ads & In-Feed Ads)** from true **organic algorithm reach** to expose traffic cannibalization.
-- **Rule-Based Recommendation Engine:** Translates variance data into plain-English strategic directives (**SCALE**, **KEEP**, **STOP**, or **TEST**) for next month's media plan.
-
-### Step 4: Upgrade from Single-Campaign Browser Audits to Multi-Client Excel Automation (Action Required)
-The **free browser web app** is built for quick, single-session campaign audits—once you close or refresh your browser tab, your session data resets. 
-
-If you manage ongoing client retainers, run multi-account agency rosters, or need to save historical month-over-month (MoM) data without rebuilding reports from scratch every 30 days:
-
-👉 **[Download the Unlocked White-Label TikTok Monthly Performance Report Excel Template (.xlsx)](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance)** — *Get the permanent, reusable desktop Excel workbook with full formula access, customizable white-label slide outputs, and a 30-day no-questions-asked money-back guarantee.*
+**That is exactly why this template exists:** every cross-factor relationship is already pre-built, standardized, and automated so you can paste raw data and get expert-level clarity immediately.
 
 ---
 
-## Why I Built This TikTok Marketing Analytics & Attribution Framework
+## 4 Costly TikTok Blind Spots This System Protects You From (Plain-English Guide)
 
-Most **TikTok agency reporting failures** are not data collection failures—they are analytical attribution failures.
+You don't need a background in statistics or advanced Excel modeling to make smart TikTok decisions. TikTok's native dashboard is designed to encourage you to spend more—not to protect your profit margin. Here are the **4 industry blind spots** built into the logic of this system:
 
-In practice, digital marketing agencies hand clients monthly spreadsheets packed with *impressions, video views, CTR, engagement rates, and platform-reported ROAS* without answering the only commercial question the brand owner actually pays for:
+### 1. The "Fake Growth" Trap (Paid Ads Masking Dying Organic Content)
+* **The Beginner Blind Spot:** Your account hits 500,000 views this month (up from 200,000 last month), so you celebrate. What you didn't see is that 450,000 views came from paid ads while free organic views quietly crashed to 50,000. The day you pause ad spend, your traffic disappears.
+* **How the System Protects You:** Automatically splits every view, click, and follower into **"Bought Traffic" (Paid Ads)** vs. **"Earned Traffic" (Free Organic)** so you never mistake a bigger ad bill for real brand momentum.
 
-> **"What specific driver caused our TikTok performance to change this month, and how should we reallocate our content and ad budget next month?"**
+### 2. The "Viral Vanity" Illusion (1 Million Views That Still Lose Money)
+* **The Beginner Blind Spot:** Chasing likes and views from audiences who never buy—or having different team members calculate ROAS and CPA differently every month.
+* **How the System Protects You:** Locks in uniform commercial metrics that connect content to cash flow: **3-Second Hook Rate** *(Did they stop scrolling?)*, **Hold Rate** *(Did they keep watching?)*, **CTR** *(Did they click to your store?)*, **CPA** *(What did one buyer cost?)*, and **Blended ROAS / MER** *(For every $1 spent, how many real dollars came back?)*.
 
-Without a standardized **paid vs. organic attribution model**, a client seeing a month-over-month drop in blended engagement rate will falsely blame the creative production team. By isolating **media buying amplification** from **organic algorithm distribution**, the true operational root cause emerges:
+### 3. Flying Blind Without a Market Compass
+* **The Beginner Blind Spot:** Your ads have a 1.5% CTR and a $25 CPA. Is that great or terrible? Without knowing what similar businesses in your country and niche pay, you are guessing in the dark.
+* **How the System Protects You:** Built-in **country and industry benchmarks** (E-Commerce, Beauty, SaaS, Mobile Apps, etc.) automatically grade your numbers in plain English—e.g., *"Your CTR is 30% above the Beauty benchmark, but CPA is too high: optimize your checkout page, not your TikTok hooks."*
 
-| TikTok Performance Dimension | Surface-Level Client Misinterpretation | Data-Backed Attribution Diagnosis (Actual Finding) |
+### 4. Panic-Fixing the Wrong Problem
+* **The Beginner Blind Spot:** When sales dip for a few days, teams panic—rewriting scripts, pausing everything, or changing targeting all at once, making it impossible to know what actually worked.
+* **How the System Protects You:** Smooths out short-term daily noise and runs every campaign through a clear **4-Action Decision Rulebook** so you know exactly what to do on Monday morning:
+  1. 🟢 **SCALE (Increase Budget):** Profitably beating your target ROAS and CPA—safely add budget.
+  2. 🔵 **KEEP (Maintain Baseline):** Generating healthy engagement and steady returns—leave it running.
+  3. 🟡 **TEST (Fix One Bottleneck):** Strong video attention but weak clicks or sales—keep the topic, test a new CTA or landing page offer.
+  4. 🔴 **STOP (Cut Cash Burn):** Exceeding your maximum allowable CPA—pause immediately and save your budget.
+
+---
+
+## What You Get Inside: From Raw CSVs to Confident Decisions
+
+Instead of dumping 20 tabs of raw numbers into a spreadsheet no one reads, this system maps everyday TikTok bottlenecks directly to automated commercial outputs:
+
+| Everyday Problem You Face | Interconnected Variables Cross-Checked | Ready-to-Use Output You Get |
 | :--- | :--- | :--- |
-| **Blended Engagement Rate (ER %)** | *"Our video creative quality is declining."* | **Organic ER is stable; blended ER was diluted by broad paid reach.** |
-| **Paid Media Buying Spend (Ad Spend)** | Ignored during creative review calls | **Increased +240% on cold broad-targeting conversion campaigns.** |
-| **Organic For You Page (FYP) Reach** | *"The TikTok algorithm is shadowbanning us."* | **Consistent baseline organic distribution across core followers.** |
-| **Paid Amplification (Spark & In-Feed Ads)** | Hidden inside total profile view counts | **Accounted for 78% of total top-of-funnel traffic volume.** |
-| **Executive Root-Cause Diagnosis** | Content production failure | **Media buying audience targeting & budget allocation imbalance.** |
+| **"Is TikTok actually making us money?"** | **Blended ROAS**, **MER (Marketing Efficiency Ratio)**, Paid CPA, CAC, Incremental Revenue | Clear profitability view proving whether paid ads drive *new* sales or just cannibalize organic traffic. |
+| **"Was that viral video luck, or can we repeat it?"** | **3-Second Hook Rate**, **Video Hold Rate**, Watch Time, Completion Rate, Engagement Rate | Identifies winning **UGC creative hooks** and creator formats worth replicating. |
+| **"Are these numbers actually good for our niche?"** | Market-Adjusted **CPM**, **CPC**, **CTR**, **CVR**, and **CPA** by country & vertical | Objective, benchmark-backed grades that end subjective debates with bosses or clients. |
+| **"Why did conversions suddenly stall?"** | **Spark Ads vs. Non-Spark Split**, Frequency, Creative Fatigue Index, Paid/Organic Follower Ratio | Pinpoints whether to brief fresh creatives, refresh audiences, or fix your landing page. |
+| **"I hate spending Sunday building monthly decks."** | Month-over-Month (MoM) Variance, Moving Averages, Budget Pacing, Channel Share % | Clean **Executive Dashboard** & white-label **Slides Output** ready to present in minutes. |
 
-With proper attribution, your strategic directive flips completely. Instead of telling the team to *"shoot better TikTok videos,"* your data-backed agency recommendation becomes: *"Cut low-efficiency Top-of-Funnel cold traffic spend by 30% and reallocate budget into high-converting creator Spark Ads."*
+### Preview the Spreadsheet Layout
+Want to check the layout, tabs, and formula transparency before downloading? Inspect the live preview here:
 
----
+👉 **[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1i3q6HAQCca-5AfH4CjU5eOnGMMLe7_T4/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
 
-## Common TikTok Agency Reporting Bottlenecks This System Eliminates
-
-| Agency Operational Bottleneck | Legacy Manual Spreadsheet Workflow (Without This Tool) | Standardized Analytics Workflow (With This Template) |
-| :--- | :--- | :--- |
-| **Paid vs. Organic Attribution Blind Spots** | Paid Spark Ads inflate total video views, masking organic decay until ad budgets are paused. | **Paid vs. Organic contribution** is mathematically decomposed and visualized side-by-side. |
-| **Vanity Metric Data Dumps** | Clients receive 20-tab CSV dumps and raw **TikTok Ads Manager** screenshots with zero strategic takeaways. | Automated **Recommendation Engine** outputs clear **SCALE / KEEP / STOP / TEST** action items. |
-| **Arbitrary Performance Evaluations** | Account managers guess whether a $12 CPM or 1.2% CTR is "good" based on gut feeling. | Built-in **vertical & country TikTok benchmarks** provide objective, market-adjusted scoring. |
-| **Unpredictable UGC Creative Production** | Viral TikTok videos are treated as unrepeatable luck; losing ads are scaled by mistake. | **Hook Rate, Hold Rate, and CPA diagnostics** isolate repeatable winning creator frameworks. |
-| **High Senior Strategist Labor Costs** | Senior media buyers burn 6–10 billable hours every month fixing broken Excel pivot tables. | **Plug-and-play CSV ingestion** standardizes analysis so junior coordinators can generate reports in 5 minutes. |
+> **Compatibility Note:** Google Sheets previews may show occasional `#NAME?` or formula display warnings due to minor function differences between Google Sheets and Microsoft Excel. These are preview-only artifacts and do not affect the actual `.xlsx` workbook. For full automated functionality, open the downloaded `.xlsx` file in Microsoft Excel.
 
 ---
 
-## Who This Is For: Target Marketing Roles & Software Template Use Cases
+## How It Works: Go from Messy Exports to a Pro Report in 4 Steps (Under 5 Minutes)
 
-This **TikTok analytics and reporting template** is engineered around the exact daily workflows and search intents of performance marketing professionals:
+### Step 1: Set Your Business Context & Targets (`Setup` Tab)
+Enter your Brand/Client Name, Reporting Month, Target Country (e.g., US, UK, EU, SEA), and Market Vertical (*DTC E-Commerce, Beauty & Skincare, Mobile Apps, B2B SaaS*, etc.). The workbook automatically loads the matching **TikTok industry benchmarks** and applies your target **ROAS, CPA, CTR, and ER**.
 
-- **Social Media Account Managers & Client Success Leads** searching for a **white-label TikTok monthly report template** to standardize end-of-month client presentations and reduce churn across 10+ brand retainers.
-- **TikTok Media Buyers & Paid Social Performance Marketers** needing a **TikTok Ads ROAS calculator and CPA tracker** to balance prospecting vs. retargeting budgets and prove incremental lift over organic traffic.
-- **UGC Creative Strategists & Short-Form Video Directors** looking for a **TikTok creative performance tracker** to monitor *3-second hook rates*, identify creative fatigue early, and brief creators with data-backed hooks.
-- **Digital Marketing Agency Founders & Operations Directors** seeking a **scalable agency reporting operating system** that removes dependency on senior analysts for routine monthly deck creation.
-- **Freelance Social Media Consultants & TikTok Growth Auditors** requiring a rapid **TikTok account audit template** to diagnose wasted ad spend during prospective client pitches and close higher-ticket retainers.
-- **In-House DTC E-Commerce Growth Managers** who need a **blended MER and social attribution workbook** to report TikTok channel profitability directly to CMOs and CFOs.
+### Step 2: Paste Raw Exports from TikTok (`Raw_Organic_Data` & `Raw_Paid_Data`)
+Export your monthly `.csv` files directly from **TikTok Business Center / Creator Studio** and **TikTok Ads Manager**, then paste them into the designated input tabs. Built-in standardization logic cleans headers, aligns dates, and formats currencies automatically—no manual VLOOKUPs or pivot table repairs.
 
-*Scope Note: This is a strategic marketing analytics and decision-support workbook. It is NOT a social media post scheduler, video editing suite, or live API connector replacement for enterprise data warehouses (such as Snowflake, Looker, or Tableau).*
+### Step 3: Let the Diagnostic Engines Cross-Check Everything Automatically
+Open the dashboard tabs to instantly review:
+* **Paid vs. Organic Attribution Split:** See true organic health alongside Spark Ads & In-Feed amplification.
+* **Creative & Funnel Diagnostics:** Spot hook drop-offs, creative fatigue, and conversion leaks at a glance.
+* **Automated Action Plan:** Get plain-English **SCALE / KEEP / TEST / STOP** directives for next month's budget.
 
----
+### Step 4: Present Like a Seasoned Strategist (Free Web Tool vs. Full Excel System)
+* **Need a quick one-off check today?** Use the **[Free Browser Web App](https://hyvoid.github.io/tiktok-marketing-roi-calculator/)** to test the calculations on a single campaign right now *(note: browser data resets when you close or refresh the tab)*.
+* **Managing a real brand, client retainer, or monthly reporting cycle?** Save yourself hours every month and keep permanent month-over-month history with the unlocked desktop Excel workbook:
 
-## High-Intent TikTok Agency Workflows & Client Reporting Scenarios
-
-Deploy this **TikTok reporting framework** across the four highest-leverage moments in agency account management:
-
-### 1. Automated End-of-Month Client Retros & QBRs (Quarterly Business Reviews)
-Stop manually calculating Month-over-Month (MoM) percentage changes every 30 days. Paste your last 30 days of **TikTok Ads Manager** and organic post exports into the workbook, and instantly generate the `Executive_Dashboard` and `Slides_Output` tabs to anchor your monthly client retention calls.
-
-### 2. Pre-Sales TikTok Account Audits for New Business Pitching
-When a prospective brand grants you view-only access to their **TikTok Business Center**, load their historical 90-day CSV data into the browser app or Excel template. Within 3 minutes, hand the prospect a visual gap analysis exposing their **paid-to-organic cannibalization**, high-CPA ad groups, and benchmark deficits to win the agency retainer.
-
-### 3. Influencer Marketing & Spark Ads Campaign Post-Mortems
-After wrapping up a product launch, Black Friday / Cyber Monday (BFCM) push, or creator whitelisting campaign, use the `Attribution_Engine` to prove exactly how much incremental revenue and follower lift your **Spark Ads** generated above baseline organic velocity.
-
-### 4. Mid-Month Creative Fatigue & ROAS Drop Troubleshooting
-When a client's blended ROAS suddenly dips mid-month, run a 14-day trend diagnostic to determine within seconds whether you need to brief new **UGC video hooks** (creative decay) or pause over-saturated ad sets (media buying fatigue).
+👉 **[Download the Full White-Label TikTok Monthly Performance Report Excel System (.xlsx)](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance)**  
+*One-time lightweight investment · Fully unlocked Excel formulas · Customizable with your own branding · Ongoing bug fixes & updates · 30-day no-questions-asked money-back guarantee.*
 
 ---
 
-## The Business Logic & Methodology: Plain-English Guide to Smarter TikTok Decisions (No Data Science Required)
+## Who This Tool Is Built For
 
-You do not need a background in statistics, data science, or advanced Excel modeling to use this system. 
+This template was designed specifically for practical operators who need **agency-grade analytical rigor without hiring a $10,000/month strategist or building complex BI pipelines**:
 
-Most business owners, brand managers, and junior marketers lose money on TikTok not because they lack effort, but because **TikTok's native numbers are designed to encourage more spending—not to show you true business profit.** 
+* **Solo Freelancers & Social Media Consultants:** Walk into client pitches and monthly calls with a polished, white-label dashboard that justifies higher retainers—and run rapid 5-minute pre-sales audits to win new accounts.
+* **Small Business & DTC E-Commerce Owners:** Cut through vanity metrics, see your real **Blended ROAS (MER)**, and stop wasting ad spend on campaigns that only look good inside TikTok Ads Manager.
+* **Junior Account Managers & In-House Marketers:** Replace stressful, error-prone manual spreadsheets with a repeatable 5-minute workflow that earns trust from founders, CMOs, and clients.
+* **Boutique Digital Agencies & Paid Social Media Buyers:** Standardize monthly reporting and QBR decks across multiple client accounts without burning senior strategist hours fixing broken Excel sheets.
+* **UGC Creative Strategists:** Track **3-Second Hook Rate, Hold Rate, and Creative Fatigue** alongside CPA to brief creators with data instead of gut feelings.
 
-Here is a plain-English breakdown of the **4 hidden business blind spots** that trap most teams, and how the commercial logic inside this template protects your budget:
-
-### Blind Spot 1: The "Fake Growth" Trap (When Paid Ads Quietly Hide Dying Content)
-* **The Real-World Problem:** Imagine your TikTok account got 500,000 views this month—up from 200,000 last month. You celebrate and give your video team a bonus. What you *didn't* notice is that 450,000 of those views came from paid ads, while your free organic views actually crashed from 200,000 down to 50,000. The moment you pause your ad credit card, your traffic drops to near zero.
-* **How This System Fixes It (Paid vs. Organic Separation):** The workbook automatically splits every view, click, and follower into two clear buckets: **"Bought Traffic" (Paid Ads)** vs. **"Earned Traffic" (Free Organic)**. You will never again mistake a bigger ad bill for real brand popularity.
-
-### Blind Spot 2: The "Viral Vanity" Illusion (Why 1 Million Views Can Still Lose Money)
-* **The Real-World Problem:** Beginners often chase viral views and likes. If a funny video gets 1,000,000 views from teenagers who never buy your $80 skincare product, your dashboard looks exciting while your bank account shrinks. Furthermore, different team members often calculate metrics differently, making monthly comparisons useless.
-* **How This System Fixes It (Standardized Business KPIs):** Instead of surface-level likes, the engine locks in uniform financial definitions across your entire team: **Hook Rate** *(Did they stop scrolling?)*, **Click-Through Rate** *(Did they visit your store?)*, **CPA** *(How much did it cost to get one buyer?)*, and **True ROAS** *(For every $1 spent on TikTok, how many dollars came back?)*.
-
-### Blind Spot 3: Flying Blind Without an Industry Compass
-* **The Real-World Problem:** Suppose your TikTok ads get a 1.5% click rate and cost $25 per sale. Is that amazing or terrible? If you don't know what competing brands in your exact industry and country are paying right now, you might shut down a winning campaign—or keep pouring money into a terrible one.
-* **How This System Fixes It (Built-In Market Benchmarks):** When you select your country and industry in Step 1, the tool compares your numbers against real-world industry averages. It tells you instantly in plain text: *"Your click rate is 30% above the Beauty industry average, but your checkout cost is too high—fix your website landing page, not your TikTok videos."*
-
-### Blind Spot 4: Fixing the Wrong Problem (Firing the Video Team When the Ad Buyer Is at Fault)
-* **The Real-World Problem:** When sales drop, businesses usually panic and change everything at once—firing creators, slashing budgets, or remaking every video. In reality, a single week of bad weather or an aggressive ad budget spike on the wrong audience can make good videos look like failures.
-* **How This System Fixes It (Trend Diagnostics & The 4-Action Rulebook):** First, the tool smooths out short-term daily noise so you don't overreact to a single bad weekend. Second, it runs every campaign through a clear, rule-based decision tree that tells even a complete beginner exactly what action to take next Monday morning:
-  1. 🟢 **SCALE (Increase Budget):** This video/ad is making profitable sales above your target—put more money behind it.
-  2. 🔵 **KEEP (Maintain):** Content is building healthy engagement at a fair cost—keep running it as your baseline.
-  3. 🟡 **TEST (Experiment):** Viewers are watching the video, but not clicking to buy—keep the video topic, but test a new call-to-action or product offer.
-  4. 🔴 **STOP (Cut Immediately):** This campaign is burning cash above your maximum acceptable cost per sale—turn it off today and save your budget.
+*Honest Scope Note: This is a lightweight, decision-focused analytics and reporting workbook. It is NOT a social media post scheduler, video editor, or live enterprise API warehouse connector (like Snowflake, Looker, or Tableau).*
 
 ---
 
-## Technical Details & Workbook System Architecture
+## 4 High-Leverage Moments to Use This System
 
-### Multi-Layer Data Pipeline Flow
+1. **Stress-Free Monthly Reviews & Client Retros:** Paste 30 days of exports and immediately generate the `Executive_Dashboard` and `Slides_Output` tabs—turning a 6-hour monthly chore into a 5-minute routine.
+2. **5-Minute Pre-Sales Audits (Win More Clients):** Ask a prospective brand for their last 90 days of CSV exports, drop them into the workbook, and hand them an objective benchmark gap & cannibalization diagnosis that closes the deal.
+3. **Creator, Influencer & Spark Ads Post-Mortems:** After a product launch or seasonal sale (e.g., BFCM), isolate exactly how much incremental revenue and follower growth **Spark Ads** generated above organic baseline velocity.
+4. **Mid-Month "Why Did Sales Drop?" Troubleshooting:** Run a quick 14-day trend check to see immediately whether you need fresh **UGC video hooks** (creative fatigue) or budget reallocation (media buying saturation).
+
+---
+
+## Under the Hood: Transparent Architecture & Excel Logic
+
+You never have to touch a formula to use this workbook—but nothing is locked in a black box. Every calculation is clean, auditable, and built with standard Excel logic:
+
+### Multi-Layer Data Pipeline
 
 ```text
 [Setup Parameters] (Country, Industry Vertical, Target ROAS / CPA / CTR / ER)
    ↓
-[Raw_Organic_Data] & [Raw_Paid_Data] (Direct CSV Ingestion from TikTok Native Exports)
+[Raw_Organic_Data] & [Raw_Paid_Data] (Direct CSV Paste from TikTok Native Exports)
    ↓
 [Calculation_Engine] (Metric Normalization, Currency Alignment, Hook/Hold Rate Math)
    ↓
 [Attribution_Engine] (Isolates Organic Reach vs. Paid Spark/In-Feed Amplification)
-[Trend_Engine] (MoM Variance, Rolling Averages & Seasonality Smoothing)
+[Trend_Engine]       (MoM Variance, Rolling Averages & Seasonality Smoothing)
    ↓
-[Insight_Engine] (Benchmark Delta Scoring & Creative Fatigue Detection)
+[Insight_Engine]        (Benchmark Delta Scoring & Creative Fatigue Detection)
 [Recommendation_Engine] (Automated IF/IFS Decision Matrix: SCALE / KEEP / TEST / STOP)
    ↓
-[Executive_Dashboard] & [Slides_Output] (Client-Ready White-Label Visual Reports)
-
+[Executive_Dashboard] & [Slides_Output] (White-Label Visual Reports Ready to Share)
 ```
 
-### Core Excel Formula Logic Examples
+### Sample Formula Logic Inside the Workbook
 
 **1. Paid vs. Organic Attribution Decomposition:**
-
 ```excel
 Organic_View_Contribution_Pct = Organic_Video_Views / (Organic_Video_Views + Paid_Ad_Impressions)
 Paid_Amplification_Share_Pct  = Paid_Ad_Impressions / (Organic_Video_Views + Paid_Ad_Impressions)
-
 ```
 
 **2. Benchmark-Adjusted Automated Strategy Directives:**
-
 ```excel
 =IFS(
   AND(Blended_ROAS >= Target_ROAS, Paid_CPA <= Target_CPA), "SCALE: Increase Ad Spend +20%",
@@ -208,42 +186,44 @@ Paid_Amplification_Share_Pct  = Paid_Ad_Impressions / (Organic_Video_Views + Pai
   Paid_CPA > (Target_CPA * 1.3), "STOP: Pause Inefficient Ad Group Immediately",
   TRUE, "KEEP: Maintain Current Baseline Cadence"
 )
-
 ```
 
 ---
 
-## Related Performance Marketing Templates & Decision-Support Systems
+## Built by Theseus Workshop: Expert Industry Logic, Ready Out of the Box
 
-Explore other open-source marketing calculators and downloadable **Excel operating systems** in this series:
+**Theseus Workshop** exists for one simple mission: **turning senior-level industry frameworks into affordable, plug-and-play Excel decision tools that everyday practitioners can use immediately.**
 
-* **[Marketing-Audit-Decision-Console](https://github.com/HyVoid/Marketing-Audit-Decision-Console)** — What should we fix first in marketing performance? — Audit marketing channel performance by reconciling ad spend data with actual revenue attribution.
-* **[Marketing-Budget-Allocation-Simulator](https://github.com/HyVoid/Marketing-Budget-Allocation-Simulator)** — Where should the next dollar of marketing spend go? — Allocate marketing budget across channels using portfolio theory and return simulation.
-* **[Paid-Media-Data-Hub](https://github.com/HyVoid/Paid-Media-Data-Hub)** — How do we turn paid media exports into usable performance data? — Transform paid media data exports into standardized decision-ready performance reports.
-* **[Membership-Engagement-Analytics-Workspace](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace)** — Which members are engaged slipping or ready for intervention? — Identify member churn risk and engagement trends across lifetime participation history.
-* **[crm-shopify-marketing-attribution-excel](https://github.com/HyVoid/crm-shopify-marketing-attribution-excel)** — Which marketing spend actually produced profitable revenue? — Connect marketing acquisition channels to CRM sales progression and Shopify revenue through unified customer identity attribution.
-* **[igaming-affiliate-ftd-analyzer-excel](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel)** — Which affiliate and media-buying traffic sources deserve more budget, holding, cutting, or review based on early depositor cohort performance? — Evaluate early player cohorts against cost-per-first-time-depositor thresholds to drive scale, keep, stop, or review budget decisions.
+Whether you are running a growing small business, managing client work solo, or leveling up inside a lean team, you shouldn't need expensive enterprise software to make disciplined, multi-factor decisions. Alongside our marketing analytics tools, we build and actively maintain complete, bug-tested Excel workflow kits across **Cash Flow Management, Supply Chain, Construction, Lean Manufacturing, and Compliance**.
+
+### Related Performance Marketing Decision Tools in This Series
+
+* **[Marketing-Audit-Decision-Console](https://github.com/HyVoid/Marketing-Audit-Decision-Console)** — *What should we fix first in marketing performance?* — Reconcile ad spend data with actual revenue attribution across channels.
+* **[Marketing-Budget-Allocation-Simulator](https://github.com/HyVoid/Marketing-Budget-Allocation-Simulator)** — *Where should the next dollar of marketing spend go?* — Allocate budgets across channels using portfolio return simulation.
+* **[Paid-Media-Data-Hub](https://github.com/HyVoid/Paid-Media-Data-Hub)** — *How do we turn messy paid media exports into usable reports?* — Standardize multi-platform paid media CSVs into decision-ready dashboards.
+* **[Membership-Engagement-Analytics-Workspace](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace)** — *Which members are slipping or ready for intervention?* — Track member churn risk and engagement trends across participation history.
+* **[crm-shopify-marketing-attribution-excel](https://github.com/HyVoid/crm-shopify-marketing-attribution-excel)** — *Which marketing spend actually produced profitable revenue?* — Connect acquisition channels to CRM sales stages and Shopify revenue.
+* **[igaming-affiliate-ftd-analyzer-excel](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel)** — *Which traffic sources deserve more budget, holding, or cutting?* — Evaluate early cohort performance against cost-per-first-time-depositor thresholds.
 
 ---
 
-## Questions, Feedback & Product Updates
+## Questions, Feedback & Ongoing Product Updates
 
-This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
+We continuously maintain and iterate on our workbooks based on real-world user workflows and edge cases. Feedback, workflow questions, and bug reports are always welcome:
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+* **Usage help & questions:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+* **Feature ideas & workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+* **Release notes & improvements:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+* **Report a bug:** Use the **Report a bug** issue form in this repository (please include your workbook version, affected tab/step, expected vs. actual output, and reproducible steps).
 
 ## Privacy & Data Handling Notice
 
-Please use synthetic or adequately de-identified examples when reporting issues. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
+Please use synthetic or adequately de-identified examples when reporting issues or asking questions. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
 
-Do not publish TikTok account credentials, client ad exports, creator contact details, unpublished campaign strategy, customer-level conversion data, or confidential client reports. Use synthetic campaign IDs and values.
+Do not share TikTok account credentials, client ad exports, creator contact details, unpublished campaign strategies, customer-level conversion records, or confidential client reports. Use synthetic campaign IDs and sample numbers only.
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Check the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Review the current implementation and data-handling notes before testing with live business data—when uncertain, test with synthetic data only.
 
 ## License
 
 This project is licensed under the **Apache License 2.0**. See the `LICENSE` file in this repository for full legal details.
-
