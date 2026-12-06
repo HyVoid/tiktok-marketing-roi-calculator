@@ -18,7 +18,6 @@ The **TikTok Monthly Performance Report Template** is a free browser-based **Tik
 >  
 > 📥 **Get the Ready-to-Use Excel System (`.xlsx`)** → [Download the White-Label TikTok Monthly Performance Report Excel Template](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance) *(Unlocked formulas, 8 pre-wired analytical tabs, reusable across months/clients & backed by a 30-day no-questions-asked money-back guarantee)*  
 >  
-> 👀 **Inspect Before You Download** → [Preview the Live Spreadsheet Structure in Google Sheets](https://docs.google.com/spreadsheets/d/1i3q6HAQCca-5AfH4CjU5eOnGMMLe7_T4/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
 ---
 
@@ -106,9 +105,8 @@ Instead of dumping 20 messy spreadsheet tabs on your boss or client, top-perform
 ### Preview the Live Spreadsheet Layout
 Want to inspect the tabs, structure, and formula transparency before downloading?
 
-👉 **[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1i3q6HAQCca-5AfH4CjU5eOnGMMLe7_T4/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+**
 
-> **Compatibility Note:** Google Sheets previews may show occasional `#NAME?` or formula display warnings due to minor function differences between Google Sheets and Microsoft Excel. These are preview-only artifacts and do not affect the actual `.xlsx` workbook. For full automated functionality, open the downloaded `.xlsx` file in Microsoft Excel Desktop.
 
 ---
 
