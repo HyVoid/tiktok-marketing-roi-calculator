@@ -239,7 +239,7 @@ This product is maintained and improved through practical use and user feedback 
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the Report a bug issue form](https://github.com/HyVoid/tiktok-marketing-roi-calculator/issues/new/choose) *(please include your workbook version, affected tab/step, expected vs. actual result, and reproducible steps)*
+- **Report a bug or issue:** [Open the Report a bug issue form](https://github.com/HyVoid/tiktok-marketing-roi-calculator/issues/new?template=bug-report.yml) *(please include your workbook version, affected tab/step, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy & data handling notice: Share synthetic or adequately de-identified sample data only. Do not publish raw workbooks, TikTok account credentials, client ad exports, creator contact details, unpublished campaign strategies, customer-level conversion records, or confidential client reports in public GitHub issues or discussions. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—review the current implementation and test with synthetic data only when uncertain.*
