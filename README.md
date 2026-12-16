@@ -260,11 +260,11 @@ Theseus Workshop turns established business and operational logic into practical
 Explore adjacent performance marketing decision systems that connect with upstream budget planning, multi-channel attribution, and cohort analysis:
 
 - **[Marketing-Audit-Decision-Console](https://github.com/HyVoid/Marketing-Audit-Decision-Console)** — Reconcile ad spend data with actual revenue attribution across channels to decide what to fix first.
-- **[Marketing-Budget-Allocation-Simulator](https://github.com/HyVoid/Marketing-Budget-Allocation-Simulator)** — Allocate budgets across marketing channels using portfolio return simulation.
+- **[Marketing-Budget-Allocation](https://github.com/HyVoid/Marketing-Budget-Allocation)** — Allocate budgets across marketing channels using portfolio return simulation.
 - **[Paid-Media-Data-Hub](https://github.com/HyVoid/Paid-Media-Data-Hub)** — Standardize messy multi-platform paid media CSV exports into decision-ready dashboards.
 - **[Membership-Engagement-Analytics-Workspace](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace)** — Track member churn risk and engagement trends across participation history.
-- **[crm-shopify-marketing-attribution-excel](https://github.com/HyVoid/crm-shopify-marketing-attribution-excel)** — Connect acquisition channels to CRM sales stages and Shopify revenue.
-- **[igaming-affiliate-ftd-analyzer-excel](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel)** — Evaluate early cohort performance against cost-per-first-time-depositor thresholds to guide budget scaling or cuts.
+- **[shopify-marketing-attribution](https://github.com/HyVoid/shopify-marketing-attribution)** — Connect acquisition channels to CRM sales stages and Shopify revenue.
+- **[affiliate-analyzer-excel](https://github.com/HyVoid/affiliate-analyzer-excel)** — Evaluate early cohort performance against cost-per-first-time-depositor thresholds to guide budget scaling or cuts.
 
 ---
 
