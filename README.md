@@ -11,9 +11,9 @@
 
 The **TikTok Monthly Performance Report Template** is a ready-to-use, white-label **Microsoft Excel reporting workbook (`.xlsx`)** paired with an **interactive browser workflow trial**. Originally engineered to standardize multi-country reporting for a European TikTok marketing agency, it gives **small business owners, solo freelancers, junior marketers, and boutique agencies** structured Paid vs. Organic attribution, country-and-industry benchmarking, Blended ROAS / MER calculation, and automated next-month budget actions (`SCALE / KEEP / TEST / STOP`) without requiring a BI stack or recurring SaaS subscriptions.
 
-> **Try the workflow:** [Open the interactive workflow demo](https://hyvoid.github.io/tiktok-marketing-roi-calculator/) — Explore a representative TikTok attribution and ROAS workflow in your browser. This experience demonstrates the core problem-solving process; it does not include the full analysis capabilities, 8-sheet architecture, or reusable multi-month tracking of the Excel workbook.
+> **Try the workflow:** [Open the interactive workflow demo](https://hyvoid.github.io/tiktok-marketing-roi-calculator/). Explore a representative TikTok attribution and ROAS workflow in your browser. This experience demonstrates the core problem-solving process; it does not include the full analysis capabilities, 8-sheet architecture, or reusable multi-month tracking of the Excel workbook.
 >
-> **Use the Excel workbench:** [Get the White-Label TikTok Monthly Performance Report Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance) — Obtain the full unlocked desktop workbook with 8 pre-wired analytical sheets, `Slides_Output` views, white-label branding, and reusable client/month tracking.
+> **Use the Excel workbench:** [Get the White-Label TikTok Monthly Performance Report Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance). Obtain the full unlocked desktop workbook with 8 pre-wired analytical sheets, `Slides_Output` views, white-label branding, and reusable client/month tracking.
 
 ---
 
@@ -248,12 +248,13 @@ This product is maintained and improved through practical use and user feedback 
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [Theseus Workshop Product Page](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook:** [View TikTok Agency Performance & Reporting Analyzer in the Workshop](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -276,14 +277,19 @@ The downloadable commercial Excel workbook (`.xlsx`) distributed through [Theseu
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View TikTok Agency Performance & Reporting Analyzer in the Workshop](https://www.theseusworkshop.com/l/vrpefh?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=tiktok-agency-performance) to inspect workbook previews and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your TikTok reporting and budget decisions clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
